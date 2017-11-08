@@ -2,11 +2,11 @@ Youtube Linki: https://www.youtube.com/channel/UCnJJCPELtCoyi4jjdi7hsmw
 
 Tavsiye Ettikleri:
 
-- [Konsol Üssü](Konsol-Ussu)
-- [Tayfun'un Oyun Serüvenleri](Tayfunun-Oyun-Seruvenleri)
+- [Konsol Üssü](Konsol-Üssü)
+- [Tayfun'un Oyun Serüvenleri](Tayfun'un-Oyun-Serüvenleri)
 - [Noldoist TV](Noldoist-TV)
-- [Cengiz's Game Retro Room](Cengizs-Game-Retro-Room)
+- [Cengiz's Game Retro Room](Cengiz's-Game-Retro-Room)
 - [Review Broow](Review-Broow)
-- [Mösyö Pikselans](Mosyo-Pikselans)
-- [Talha Aynacı](Talha-Aynaci)
+- [Mösyö Pikselans](Mösyö-Pikselans)
+- [Talha Aynacı](Talha-Aynacı)
 - [Sinan Akkol](Sinan-Akkol)
