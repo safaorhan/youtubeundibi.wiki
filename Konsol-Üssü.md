@@ -1,7 +1,7 @@
 Youtube Linki: https://www.youtube.com/channel/UCVPfwYzn7JKp6eH2echqbxg
 
 Tavsiye Ettikleri:
-- [Hakan'ın Köşesi](Hakanin-Kosesi)
+- [Hakan'ın Köşesi](Hakan'ın-Köşesi)
 - [Party Chat](Party-Chat)
 - [Son Oyuncak](Son-Oyuncak)
 - [Bobin Kafa](Bobin-Kafa)
@@ -13,4 +13,4 @@ Tavsiye Ettikleri:
 - [Tayfun'un Oyun Serüvenleri](Tayfun'un-Oyun-Serüvenleri)
 - [Konsol Oyun](Konsol-Oyun)
 - [Tek Tabanca Gamer](Tek-Tabanca-Gamer)
-- [KarıKoca Gaming](KariKoca-Gaming)
+- [KarıKoca Gaming](KarıKoca-Gaming)
