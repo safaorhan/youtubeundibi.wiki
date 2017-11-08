@@ -10,7 +10,7 @@ Tavsiye Ettikleri:
 - [Fragtist](Fragtist)
 - [Orhun Kayaalp](Orhun-Kayaalp)
 - [Gamer Rocko](Gamer-Rocko)
-- [Tayfun'un Oyun Serüvenleri](Tayfunun-Oyun-Seruvenleri)
+- [Tayfun'un Oyun Serüvenleri](Tayfun'un-Oyun-Serüvenleri)
 - [Konsol Oyun](Konsol-Oyun)
 - [Tek Tabanca Gamer](Tek-Tabanca-Gamer)
 - [KarıKoca Gaming](KariKoca-Gaming)
