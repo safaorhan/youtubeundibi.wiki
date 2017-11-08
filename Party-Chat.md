@@ -1,0 +1,1 @@
+Youtube Linki: https://www.youtube.com/channel/UCT17FCaszANfqanlTSiKMwg
