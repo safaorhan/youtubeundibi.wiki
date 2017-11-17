@@ -2,6 +2,4 @@ Youtube'un dibi hareketinde yer alan youtube kanallarını gezmek için kanal is
 
 Ayrıca kanalların sayfalarında, youtube linkleri de bulunmaktadır.
 
-Youtube'un dibine seyahat buradan başlıyor:
-
-[Konsol Üssü](Konsol-Üssü)
+Youtube'un dibini keşfetmek için sağdaki menüden herhangi bir youtube kanalına tıklayabilir veya hareketi başlatan kanal olan [Konsol Üssü](Konsol-Üssü)'nün sayfasını ziyaret edebilirsiniz.
