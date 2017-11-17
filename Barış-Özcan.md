@@ -20,7 +20,7 @@ Youtube Linki: https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1Yw
 - [Lin Pesto](Lin-Pesto)
 - [For.Bros. Co](For.Bros.-Co)
 - [Nisan Kumru](Nisan-Kumru)
-- [Tunç Topçuoğlu](Tunç-Topçuoğlu)
+- [tunc top](tunc-top)
 - [Murat Kendugan](Murat-Kendugan)
 - [Erdi Karadeniz](Erdi-Karadeniz)
 - [BinYaprak](BinYaprak)
