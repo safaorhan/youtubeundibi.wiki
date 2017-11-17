@@ -15,7 +15,7 @@ Youtube Linki: https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1Yw
 - [Doğukan Güven Nomak](Doğukan-Güven-Nomak)
 - [Müebbet Muhabbet](Müebbet-Muhabbet)
 - [Hayallerimde Ben](Hayallerimde-Ben)
-- [Adam-Gibi-Adam](Adam-Gibi-Adam)
+- [Adam Gibi Adam](Adam-Gibi-Adam)
 - [Çay, Kahve, İnsan](Çay,-Kahve,-İnsan)
 - [Lin Pesto](Lin-Pesto)
 - [For.Bros. Co](For.Bros.-Co)
