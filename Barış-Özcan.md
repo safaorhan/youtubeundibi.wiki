@@ -1,5 +1,7 @@
 Youtube Linki: https://www.youtube.com/channel/UCv6jcPwFujuTIwFQ11jt1Yw
 
+Tavsiye Ettikleri:
+
 - [Ilgın Özgan](Ilgın-Özgan)
 - [Başak Kablan](Başak-Kablan)
 - [Basfi](Basfi)
